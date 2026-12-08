@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "0dzXXhE4Nas=",
+  "success": true,
+  "projectFilePath": "D:\\Drishya AI Apps\\C# Applications\\KafkaPractice\\KafkaPractice.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\win11\\.nuget\\packages\\confluent.kafka\\2.16.0\\confluent.kafka.2.16.0.nupkg.sha512",
+    "C:\\Users\\win11\\.nuget\\packages\\librdkafka.redist\\2.16.0\\librdkafka.redist.2.16.0.nupkg.sha512"
+  ],
+  "logs": []
+}
