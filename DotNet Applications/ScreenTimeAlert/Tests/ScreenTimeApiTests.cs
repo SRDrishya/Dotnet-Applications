@@ -33,4 +33,11 @@ public class ScreenTimeApiTests(WebApplicationFactory<Program> factory)
         var stop = await _client.PostAsync("/api/screentime/nobody/stop", null);
         Assert.Equal(HttpStatusCode.Conflict, stop.StatusCode);
     }
+
+    [Fact]
+    public async Task Home_page_is_served()
+    {
+        var page = await _client.GetStringAsync("/");
+        Assert.Contains("Screen time today", page);
+    }
 }
