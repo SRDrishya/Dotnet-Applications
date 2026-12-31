@@ -1,0 +1,14 @@
+@host = http://localhost:5080
+@user = alice
+
+### Start screen time
+POST {{host}}/api/screentime/{{user}}/start
+
+### Current status
+GET {{host}}/api/screentime/{{user}}
+
+### Alerts raised so far
+GET {{host}}/api/screentime/{{user}}/alerts
+
+### Stop screen time
+POST {{host}}/api/screentime/{{user}}/stop
